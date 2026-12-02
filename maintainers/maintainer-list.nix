@@ -18368,6 +18368,12 @@
     githubId = 585424;
     name = "Massimo Gengarelli";
   };
+  master-hax = {
+    email = "vivek@master-hax.com";
+    github = "master-hax";
+    githubId = 17506434;
+    name = "Vivek Revankar";
+  };
   MasterEvarior = {
     email = "nix-maintainer@giannin.ch";
     github = "MasterEvarior";
